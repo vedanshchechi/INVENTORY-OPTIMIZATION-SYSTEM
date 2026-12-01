@@ -1,0 +1,61 @@
+sku_id,sku_name,category,unit_cost,holding_cost_rate,ordering_cost,avg_daily_demand,demand_std_dev,avg_lead_time_days,lead_time_std_dev,current_stock,current_reorder_qty
+SKU-1001,Lithium-Ion Battery Pack 5000mAh,Electronics,247.31,0.153,51.13,27.4,7.32,21.2,4.96,98,330
+SKU-1002,ARM Cortex-M4 Microcontroller IC,Electronics,46.48,0.173,82.19,56.8,14.95,21.7,3.54,1466,680
+SKU-1003,OLED Display Module 128x64 I2C,Electronics,291.24,0.166,65.15,32.2,5.25,23.0,2.65,964,740
+SKU-1004,Industrial Power Supply 24V 10A,Electronics,234.17,0.231,94.32,54.7,17.21,14.9,2.72,1500,1260
+SKU-1005,High-Speed Optocoupler DIP-8,Electronics,224.47,0.22,29.35,27.8,4.94,8.7,1.17,26,640
+SKU-1006,Ceramic Capacitor Assortment 500V,Electronics,71.86,0.186,88.67,69.1,17.74,8.5,1.66,671,1800
+SKU-1007,Dual-Channel MOSFET Driver,Electronics,151.64,0.249,85.8,56.5,14.52,24.7,5.0,1179,1240
+SKU-1008,Precision Op-Amp Low-Noise,Electronics,159.63,0.157,111.75,57.3,15.1,11.5,2.01,1500,920
+SKU-1009,Step-Down Buck Regulator 5V 3A,Electronics,109.48,0.175,78.33,30.9,7.32,25.9,4.14,1500,870
+SKU-1010,Solid State Relay 40A 240VAC,Electronics,193.61,0.226,106.8,21.3,3.24,21.3,4.04,741,550
+SKU-1011,MEMS 6-Axis IMU Sensor,Electronics,206.71,0.247,106.77,9.0,2.38,21.3,3.85,325,140
+SKU-1012,Brushless DC Motor Controller 36V,Electronics,120.01,0.166,25.31,70.8,18.69,27.4,5.0,1500,1490
+SKU-1013,Multilayer Ceramic Inductor Kit,Electronics,321.73,0.201,43.9,40.5,6.17,27.0,5.0,1500,1090
+SKU-1014,USB-C Power Delivery Controller,Electronics,19.17,0.243,108.48,80.4,14.59,8.2,1.9,1500,2170
+SKU-1015,Fast-Blow Ceramic Fuse 10A 250V,Electronics,312.3,0.248,75.61,18.9,4.76,26.9,3.36,838,340
+SKU-1016,High-Visibility Reflective Safety Vest,Apparel,149.19,0.226,90.54,104.1,20.8,16.4,2.56,1500,1980
+SKU-1017,Heavy-Duty Flame-Resistant Work Shirt,Apparel,42.15,0.184,80.89,43.8,7.19,6.2,1.21,561,960
+SKU-1018,Merino Wool Thermal Base Layer,Apparel,18.77,0.174,88.55,41.8,6.12,20.9,3.88,1500,1040
+SKU-1019,Waterproof Breathable Rain Jacket,Apparel,36.94,0.16,65.95,67.9,14.49,17.4,3.5,1500,1630
+SKU-1020,Reinforced Steel-Toe Work Boots,Apparel,118.69,0.23,35.38,38.9,8.84,7.4,0.94,582,540
+SKU-1021,Kevlar Cut-Resistant Utility Gloves,Apparel,75.36,0.236,77.28,21.3,6.81,19.2,4.71,1500,360
+SKU-1022,Polar Fleece Insulated Beanie,Apparel,69.77,0.198,107.14,127.8,19.54,5.0,0.79,1500,2680
+SKU-1023,Ripstop Cargo Tactical Pants,Apparel,72.3,0.246,119.57,84.5,22.28,7.6,1.1,1500,1100
+SKU-1024,Chemical-Resistant PVC Apron,Apparel,121.69,0.156,80.5,77.9,22.63,7.7,1.88,44,1090
+SKU-1025,Anti-Static Cleanroom Lab Coat,Apparel,110.63,0.174,36.39,126.3,21.38,15.1,2.91,1500,3540
+SKU-1026,Insulated Winter Freezer Bib Overall,Apparel,56.09,0.176,88.62,54.3,9.4,7.2,1.42,821,760
+SKU-1027,Moisture-Wicking Athletic Work Polo,Apparel,9.42,0.212,78.48,27.5,6.26,13.6,1.63,335,520
+SKU-1028,Heavyweight Cotton Canvas Dungarees,Apparel,64.17,0.166,104.21,102.9,24.94,21.8,4.32,733,2160
+SKU-1029,Non-Slip Waterproof Overshoes,Apparel,149.63,0.16,108.42,48.1,14.33,17.6,2.17,926,1060
+SKU-1030,Breathable Mesh Cooling Hard Hat Liner,Apparel,38.95,0.213,50.08,76.1,22.91,19.4,2.21,1500,910
+SKU-1031,Hydraulic O-Ring Nitrile 70A Durometer,Industrial Parts,151.1,0.163,118.08,17.1,3.56,22.3,4.11,144,270
+SKU-1032,High-Torque Planetary Gearbox 10:1,Industrial Parts,243.01,0.233,80.34,16.1,2.34,12.0,2.82,815,370
+SKU-1033,Pneumatic Solenoid Valve 5/2-Way 24V,Industrial Parts,97.57,0.175,34.77,63.5,18.85,14.6,2.82,344,1080
+SKU-1034,Tungsten Carbide 4-Flute End Mill 10mm,Industrial Parts,429.69,0.231,108.73,6.9,1.84,12.6,3.02,367,130
+SKU-1035,Deep Groove Ball Bearing 608ZZ Chrome,Industrial Parts,122.16,0.229,35.27,70.4,20.54,9.8,2.18,846,1340
+SKU-1036,Cast Iron Flange Mounted Bearing 25mm,Industrial Parts,103.14,0.216,62.85,25.9,3.47,24.1,3.68,1093,570
+SKU-1037,Stainless Steel Hex Bolt M12x50 Gr 316,Industrial Parts,413.66,0.162,117.19,18.4,5.75,10.9,1.27,365,400
+SKU-1038,Flexible Jaw Shaft Coupling 8x12mm,Industrial Parts,195.68,0.248,35.99,72.5,11.46,5.2,0.86,727,1300
+SKU-1039,Air Filter Pressure Regulator Lubricator,Industrial Parts,164.39,0.157,88.1,29.8,5.45,26.0,5.0,955,740
+SKU-1040,Heavy-Duty Linear Rail Carriage 15mm,Industrial Parts,147.9,0.22,77.67,19.4,4.91,13.9,2.95,61,470
+SKU-1041,"Braided Stainless Hydraulic Hose 3/8""",Industrial Parts,244.03,0.15,52.26,37.2,8.78,21.0,3.56,858,1000
+SKU-1042,EPDM Rubber Vibration Damping Pad,Industrial Parts,350.58,0.246,94.92,54.4,9.62,21.3,4.11,441,1030
+SKU-1043,Helical Compression Spring Spring-Steel,Industrial Parts,298.16,0.172,43.92,6.8,1.2,16.4,3.73,18,120
+SKU-1044,"High-Pressure Ball Valve 1/2"" NPT",Industrial Parts,317.9,0.188,62.97,16.1,4.15,27.2,5.0,1500,310
+SKU-1045,Timing Belt Neoprene HTD-5M 15mm Width,Industrial Parts,82.75,0.246,74.21,8.8,1.49,26.1,4.4,880,190
+SKU-1046,Sterile Nitrile Surgical Gloves (Box 100),Healthcare Supplies,209.26,0.239,83.2,113.5,25.0,15.3,2.79,1500,3060
+SKU-1047,Digital Non-Contact Infrared Thermometer,Healthcare Supplies,101.76,0.225,104.79,56.1,15.46,9.8,1.33,989,1070
+SKU-1048,N95 Particulate Respirator (Pack 50),Healthcare Supplies,63.42,0.182,76.31,38.0,6.32,13.1,2.7,81,990
+SKU-1049,Gravity IV Administration Infusion Set,Healthcare Supplies,94.39,0.171,64.91,137.6,25.0,13.1,2.99,1500,1650
+SKU-1050,Antiseptic Povidone-Iodine Prep Swabs,Healthcare Supplies,207.69,0.18,62.05,135.9,25.0,10.6,2.23,1500,3670
+SKU-1051,Disposable Medical Face Shields (Box 25),Healthcare Supplies,52.18,0.194,27.76,63.7,16.3,8.5,1.06,529,760
+SKU-1052,Hypodermic Luer-Lok Syringes 5ml (Box 100),Healthcare Supplies,199.99,0.209,87.98,30.9,6.36,15.9,2.02,618,800
+SKU-1053,Elastic Crepe Compression Bandage 10cm,Healthcare Supplies,75.27,0.226,61.02,117.8,25.0,6.0,0.67,152,2710
+SKU-1054,Pulse Oximeter Fingertip Medical Grade,Healthcare Supplies,53.21,0.157,115.94,25.2,3.18,6.0,1.36,171,680
+SKU-1055,Alcohol Prep Pads 70% Isopropyl (Box 200),Healthcare Supplies,148.93,0.206,45.71,110.9,25.0,4.7,0.9,1422,1890
+SKU-1056,Sterile Gauze Sponges 4x4 (Pack 50),Healthcare Supplies,212.41,0.161,27.44,60.6,15.48,17.3,2.76,1500,1150
+SKU-1057,Transparent Film Adhesive Dressing,Healthcare Supplies,26.91,0.227,105.78,98.1,14.15,17.7,3.85,1500,2260
+SKU-1058,Suction Catheter 14Fr with Vent Control,Healthcare Supplies,19.83,0.215,26.2,74.6,16.27,8.9,1.37,1500,1190
+SKU-1059,Blood Pressure Cuff Adult Double-Tube,Healthcare Supplies,98.63,0.223,116.72,55.1,15.52,10.6,1.83,1064,1100
+SKU-1060,Biohazard Waste Disposal Bags 50L (Roll),Healthcare Supplies,74.3,0.175,113.79,56.3,11.83,14.0,2.6,1001,1520
